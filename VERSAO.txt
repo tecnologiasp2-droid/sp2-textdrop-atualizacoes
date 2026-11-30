@@ -1,1 +1,1 @@
-SP2 TextDrop 0.9.3
+SP2 TextDrop 0.9.4
